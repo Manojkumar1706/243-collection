@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>243 Collection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">243 Collection</div>
+    <input type="text" id="searchBar" placeholder="Search Jerseys...">
+</header>
+<section class="hero">
+    <h1>Football Legend Jerseys</h1>
+    <p>Premium Football Jerseys at Affordable Prices</p>
+    <button>Shop Now</button>
+</section>
+<section class="offer">
+    🔥 GRAND OPENING OFFER 🔥<br>
+    All Standard Jerseys ₹243 Only
+</section>
+<section class="products">
+<div class="card">
+    <img src="images/argentina.jpg" alt="Argentina Jersey">
+    <h3>Argentina #10</h3>
+    <p>₹243</p>
+    <button onclick="addToCart('Argentina #10',243)">Add To Cart</button>
+</div>
+<div class="card">
+    <img src="images/portugal.jpg" alt="Portugal Jersey">
+    <h3>Portugal #7</h3>
+    <p>₹243</p>
+    <button onclick="addToCart('Portugal #7',243)">Add To Cart</button>
+</div>
+<div class="card">
+    <img src="images/brazil.jpg" alt="Brazil Jersey">
+    <h3>Brazil #10</h3>
+    <p>₹243</p>
+    <button onclick="addToCart('Brazil #10',243)">Add To Cart</button>
+</div>
+</section>
+<section class="cart-section">
+    <h2>Cart</h2>
+    <ul id="cartItems"></ul>
+    <h3>Total: ₹<span id="totalPrice">0</span></h3>
+</section>
+<section class="order-form">
+    <h2>Place Your Order</h2>
+<input type="text" id="customerName" placeholder="Your Name">
+<input type="text" id="customerPhone" placeholder="Phone Number">
+<textarea id="customerAddress" placeholder="Delivery Address"></textarea>
+<select id="size">
+    <option>S</option>
+    <option>M</option>
+    <option>L</option>
+    <option>XL</option>
+    <option>XXL</option>
+</select>
+<button onclick="placeOrder()">Order on WhatsApp</button>
+</section>
+<footer>
+    <p>WhatsApp: 6385396306</p>
+    <p>Instagram: 243 Collection</p>
+    <p>Email: mmanojkumar1706@gmail.com</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
